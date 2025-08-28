@@ -1,0 +1,19 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          DEFAULT: '#16a34a', // 緑のベースカラー
+          light: '#22c55e',
+          dark: '#15803d',
+        },
+      },
+    },
+  },
+  plugins: [],
+}
